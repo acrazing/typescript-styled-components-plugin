@@ -47,7 +47,7 @@
     "type": "git",
     "url": "git@github.com:acrazing/typescript-styled-components-plugin.git"
   },
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@babel/cli": "^7.12.8",
     "@babel/core": "^7.12.9",
